@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Korea Map</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f0f8ff;
+    }
+    h1 {
+      color: #0055aa;
+    }
+    img {
+      border: 2px solid #0055aa;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Korea Map</h1>
+  <p>Click on North Korea or South Korea to learn more about each country.</p>
+
+  <img src="korea-map-bw.png" 
+       alt="Korea Map"
+       usemap="#Koreamap" width="400">
+
+  <map name="Koreamap">
+    <!-- North Korea clickable area -->
+    <area shape="poly" coords="40,20, 360,20, 360,180, 40,180" 
+          href="https://en.wikipedia.org/wiki/North_Korea" 
+          target="_blank" alt="North Korea">
+    
+    <!-- South Korea clickable area -->
+    <area shape="poly" coords="40,180, 360,180, 360,380, 40,380" 
+          href="https://en.wikipedia.org/wiki/South_Korea" 
+          target="_blank" alt="South Korea">
+  </map>
+</body>
+</html>
